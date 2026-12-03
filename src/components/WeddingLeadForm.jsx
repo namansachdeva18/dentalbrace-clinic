@@ -372,7 +372,7 @@ export default function WeddingLeadForm({
           20% OFF
         </div>
         <span style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.82)', lineHeight: 1.35, fontWeight: 500 }}>
-          Wedding Season offer on Smile Makeovers &amp; Aligners · Valid till 30 Oct
+          Wedding Season offer on Smile Makeovers &amp; Aligners · Valid till 31 Dec
         </span>
       </div>
 

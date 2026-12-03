@@ -143,9 +143,9 @@ const getSchema = () => ({
       "@type": "SpecialAnnouncement",
       "@id": "https://www.thedentalbrace.com/dental-offer-bathinda#announcement",
       "name": "Limited-Time Dental Care Offer — Up to 20% OFF Selected Treatments",
-      "text": "The DentalBrace Clinic & Implant Centre, Bathinda is offering up to 20% OFF on selected premium dental treatments including Dental Implants, Invisalign Clear Aligners, Smile Makeovers, Veneers, and Zirconia Crowns. Submit your enquiry online to check eligibility before treatment. Offer valid until 31 August 2026.",
+      "text": "The DentalBrace Clinic & Implant Centre, Bathinda is offering up to 20% OFF on selected premium dental treatments including Dental Implants, Invisalign Clear Aligners, Smile Makeovers, Veneers, and Zirconia Crowns. Submit your enquiry online to check eligibility before treatment. Offer valid until 31 December 2026.",
       "datePosted": "2026-08-01",
-      "expires": "2026-08-31",
+      "expires": "2026-12-31",
       "url": "https://www.thedentalbrace.com/dental-offer-bathinda",
       "announcer": {
         "@type": "Dentist",
@@ -164,7 +164,7 @@ const getSchema = () => ({
         "description": "Up to 20% discount on selected treatments"
       },
       "validFrom": "2026-08-01",
-      "validThrough": "2026-08-31",
+      "validThrough": "2026-12-31",
       "availability": "https://schema.org/InStock",
       "seller": {
         "@type": "Dentist",

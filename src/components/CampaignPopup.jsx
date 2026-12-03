@@ -265,7 +265,7 @@ const CampaignPopup = () => {
           }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
               <span style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.6)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.8px' }}>
-                🎊 Wedding Season Offer — Valid Till 30 Oct
+                🎊 Wedding Season Offer — Valid Till 31 Dec
               </span>
               <span style={{ fontSize: '0.92rem', color: '#ffffff', fontWeight: 700, lineHeight: 1.3 }}>
                 Smile Makeovers &amp; Clear Aligners
